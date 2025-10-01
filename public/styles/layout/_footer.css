@@ -1,0 +1,53 @@
+footer {
+    background-color: var(--dark-gray, #343a40);
+    color: #fff;
+    text-align: center;
+    padding: 3rem 1.5rem;
+}
+
+footer h2 {
+    color: #fff; /* Asegura que el h2 también sea blanco */
+    margin-bottom: 1rem;
+}
+
+footer p {
+    color: #ccc; /* Un gris más claro para el texto secundario */
+    margin-bottom: 1.5rem;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem; /* Más espacio entre iconos */
+    margin: 2rem 0;
+}
+
+.social-links a {
+    color: #fff;
+    font-size: 48px; /* Iconos más grandes */
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: scale(1.2); /* Efecto de zoom al pasar el ratón */
+    color: var(--primary-color, #007BFF); /* Cambia al color primario */
+}
+
+.email-btn {
+    display: inline-block;
+    background-color: var(--primary-color, #007BFF);
+    color: #fff;
+    padding: 0.8rem 2.5rem;
+    border-radius: 50px; /* Totalmente redondeado */
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 123, 255, 0.3);
+}
+
+.email-btn:hover {
+    background-color: #0056b3; /* Un azul más oscuro al pasar el ratón */
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 123, 255, 0.4);
+}

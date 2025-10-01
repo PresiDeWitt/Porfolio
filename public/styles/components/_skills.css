@@ -1,0 +1,87 @@
+/* Contenedor de los filtros de habilidades */
+#skill-filters {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+/* Contenedor de todos los iconos */
+.skills-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+/* Contenedor individual para cada habilidad (icono + nombre) */
+.skill-item {
+    display: none; /* Oculto por defecto, se muestra con JS */
+    flex-direction: column;
+    align-items: center;
+    width: 100px;
+    position: relative; /* Necesario para animar la propiedad 'top' */
+    transition: transform 0.3s ease;
+}
+
+.skill-item.show {
+    display: flex; /* Cambiado a flex para que se muestre */
+    animation: fade-in-and-wave 3s ease-in-out infinite;
+}
+
+/* Estilos del icono dentro del item */
+.skill-item i {
+    font-size: 60px;
+}
+
+/* Estilos del nombre de la habilidad */
+.skill-item span {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--dark-gray, #343a40);
+    text-align: center;
+}
+
+/* Retraso escalonado para el efecto de onda */
+.skills-icons .skill-item:nth-child(1) { animation-delay: 0s; }
+.skills-icons .skill-item:nth-child(2) { animation-delay: 0.1s; }
+.skills-icons .skill-item:nth-child(3) { animation-delay: 0.2s; }
+.skills-icons .skill-item:nth-child(4) { animation-delay: 0.3s; }
+.skills-icons .skill-item:nth-child(5) { animation-delay: 0.4s; }
+.skills-icons .skill-item:nth-child(6) { animation-delay: 0.5s; }
+.skills-icons .skill-item:nth-child(7) { animation-delay: 0.6s; }
+.skills-icons .skill-item:nth-child(8) { animation-delay: 0.7s; }
+.skills-icons .skill-item:nth-child(9) { animation-delay: 0.8s; }
+.skills-icons .skill-item:nth-child(10) { animation-delay: 0.9s; }
+.skills-icons .skill-item:nth-child(11) { animation-delay: 1s; }
+.skills-icons .skill-item:nth-child(12) { animation-delay: 1.1s; }
+.skills-icons .skill-item:nth-child(13) { animation-delay: 1.2s; }
+
+.skill-item:hover {
+    /* El hover sigue funcionando para hacerlo más grande */
+    transform: scale(1.1);
+}
+
+/* Keyframes que combinan la aparición, la onda y el pulso */
+@keyframes fade-in-and-wave {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+        top: 0;
+    }
+    15% {
+        opacity: 1;
+        transform: scale(1);
+        top: 0;
+    }
+    50% {
+        /* En el pico de la onda, el icono es un 5% más grande */
+        transform: scale(1.05);
+        top: -10px;
+    }
+    100% {
+        /* Vuelve al tamaño y posición originales para un bucle perfecto */
+        transform: scale(1);
+        top: 0;
+    }
+}

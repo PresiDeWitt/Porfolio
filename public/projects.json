@@ -1,0 +1,19 @@
+{
+  "asignaturas": [
+    {
+      "nombre": "Desarrollo Web en Entorno Cliente",
+      "proyectos": [
+        {
+          "nombre": "Window-Onload",
+          "descripcion": "Un proyecto que demuestra el uso del evento window.onload.",
+          "url": "../ProyectosClase/Desarrollo Web Entorno Cliente/Window-Onload/index.html"
+        },
+        {
+          "nombre": "Ejercicios Interactivos",
+          "descripcion": "Una colección de ejercicios interactivos de JavaScript.",
+          "url": "../ProyectosClase/Desarrollo Web Entorno Cliente/Ejercicios_Interactivos/index.html"
+        }
+      ]
+    }
+  ]
+}

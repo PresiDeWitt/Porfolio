@@ -1,0 +1,48 @@
+/* Contenedor de los filtros de proyectos */
+#project-filters {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Contenedor de la rejilla de proyectos */
+#proyectos-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+/* Estilos de las tarjetas de proyecto */
+.project-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: none; /* Ocultos por defecto */
+}
+
+.project-card.show {
+    display: block; /* Se muestran con JS */
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.project-card-content {
+    padding: 1.5rem;
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: var(--primary-color, #007BFF);
+}
+
+.project-card a {
+    text-decoration: none;
+    color: var(--primary-color, #007BFF);
+    font-weight: 600;
+    display: inline-block;
+    margin-top: 1rem;
+}

@@ -1,0 +1,37 @@
+/*
+================================================================================================
+ARCHIVO PRINCIPAL DE ESTILOS
+Este archivo no contiene estilos, solo importa todos los parciales en el orden correcto.
+================================================================================================
+*/
+
+/* 1. BASE - Estilos fundamentales y variables */
+@import url('base/_reset.css');
+@import url('base/_variables.css');
+@import url('base/_mixins.css');
+@import url('base/_globals.css');
+
+/* 2. LAYOUT - Estructura principal de la página */
+@import url('layout/_grid.css');
+@import url('layout/_header.css');
+@import url('layout/_footer.css');
+@import url('layout/_sidebar.css');
+@import url('layout/_sections.css');
+
+/* 3. COMPONENTS - Elementos reutilizables */
+@import url('components/_buttons.css');
+@import url('components/_cards.css');
+@import url('components/_skills.css');
+@import url('components/_forms.css');
+@import url('components/_modals.css');
+@import url('components/_tables.css');
+
+/* 4. PAGES - Estilos específicos para páginas concretas */
+@import url('pages/_landing-page.css'); /* Estilos para la nueva landing page */
+@import url('pages/_home.css');
+@import url('pages/_about.css');
+@import url('pages/_contact.css');
+
+/* 5. THEMES - Estilos para temas claro/oscuro */
+@import url('themes/_light.css');
+@import url('themes/_dark.css');
